@@ -1,1 +1,2 @@
 Created a CNN-based image classifier (transfer learning, data augmentation) to detect helmet vs. no-helmet for automated safety compliance.
+Note the images file was too large for upload to github, but I can provide this if somebody wants to run the code.
